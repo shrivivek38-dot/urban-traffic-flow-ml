@@ -1,0 +1,21 @@
+Feature,Importance
+num__traffic_lag_168h,0.874212384330793
+num__traffic_lag_1h,0.08383817594441759
+num__hour,0.0246285259358115
+num__traffic_lag_24h,0.009397096146521296
+num__temp_celsius,0.002170631018899613
+num__day_of_week,0.0017891368702087217
+num__month,0.001054176436707041
+num__year,0.0006426930318744065
+num__clouds_all,0.0006119186849606181
+num__is_weekend,0.00043408997743288487
+cat__weather_main_Clouds,0.0001474447805476465
+num__rain_1h,0.00010186534264414121
+cat__weather_description_sky is clear,9.535019651907055e-05
+cat__weather_description_broken clouds,9.112666760062082e-05
+cat__weather_description_overcast clouds,8.967789022438604e-05
+cat__weather_main_Rain,7.217121897378382e-05
+cat__weather_description_scattered clouds,6.898201800956947e-05
+cat__weather_description_few clouds,6.705670664686108e-05
+cat__weather_main_Clear,6.556182006111235e-05
+cat__weather_description_light rain,5.183659862056678e-05

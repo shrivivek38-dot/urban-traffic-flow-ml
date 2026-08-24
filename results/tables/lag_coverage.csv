@@ -1,0 +1,4 @@
+Feature,Available_Observations,Missing_Observations
+traffic_lag_1h,37986,2589
+traffic_lag_24h,38401,2174
+traffic_lag_168h,37519,3056
