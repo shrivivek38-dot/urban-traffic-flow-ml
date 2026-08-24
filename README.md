@@ -1,11 +1,3 @@
-Master.pdf
-PDF
-ok let me send you one of my seniors resume there you read what kind of project they have listed their as you get to know as are they normal like this or there is something special
-new-york-city-us.zip
-Zip Archive
- i have uploaded this now i have upload data alos 
- i m not getting any delete option in the page
- its done '
 Kolkata_Data_PMC_paper_TrafficCountEstimationUsingCrowdSourcedTrajectory-v0.zip
 Zip Archive
 this looks like thta 
